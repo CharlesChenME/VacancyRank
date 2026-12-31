@@ -2,9 +2,9 @@
 
 一个氧化物里可能有多个不等价氧位点。给定晶体结构和空位电荷态，VacancyRank 用局域环境对这些位点排序，帮助决定下一步优先做哪些 DFT 计算。
 
-[英文主页](README.md) · [标签与数据审计](DATA.md) · [方法、验证与适用范围](METHODS.md)
+**[打开在线演示 →](https://charleschenme.github.io/VacancyRank/)** · [英文主页](README.md) · [标签与数据审计](DATA.md) · [方法、验证与适用范围](METHODS.md)
 
-![离线浏览器展示 C2/m 二氧化钛中四个不等价氧位点的局域环境与能量对比](docs/assets/explorer.png)
+[![离线浏览器展示 C2/m 二氧化钛中四个不等价氧位点的局域环境与能量对比](docs/assets/explorer.png)](https://charleschenme.github.io/VacancyRank/)
 
 ## 一分钟试用
 

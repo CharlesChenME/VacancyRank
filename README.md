@@ -1,12 +1,12 @@
-# VacancyRank
+# VacancyRank  [![Tests](https://github.com/CharlesChenME/VacancyRank/actions/workflows/test.yml/badge.svg)](https://github.com/CharlesChenME/VacancyRank/actions/workflows/test.yml)
 
 **Which oxygen site would you remove first?** Give VacancyRank an ordered oxide and a vacancy charge. It finds symmetry-inequivalent oxygen sites, ranks them and can export unrelaxed vacancy structures for a DFT follow-up.
 
 **601 oxide structures** · **1,240 decisions** · **519 held-out chemical systems across five folds** · **CPU inference**
 
-[中文说明](README.zh-CN.md) · [Data and label audit](DATA.md) · [Methods and limitations](METHODS.md) · [All held-out predictions](benchmarks/predictions.csv)
+**[Open interactive demo →](https://charleschenme.github.io/VacancyRank/)** · [中文说明](README.zh-CN.md) · [Data and label audit](DATA.md) · [Methods and limitations](METHODS.md) · [All held-out predictions](benchmarks/predictions.csv)
 
-![The offline explorer displays the oxygen environment of TiO2 and compares the four predicted site scores with corrected DFT energies.](docs/assets/explorer.png)
+[![The offline explorer displays the oxygen environment of TiO2 and compares the four predicted site scores with corrected DFT energies.](docs/assets/explorer.png)](https://charleschenme.github.io/VacancyRank/)
 
 ### Try it in a minute
 
