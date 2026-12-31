@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>VacancyRank · An oxygen vacancy benchmark</title>
+    <meta
+      name="description"
+      content="Explore 1,240 held-out oxygen-vacancy rankings in 601 oxides. Compare model decisions against corrected DFT labels."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap line">
+        <a class="brand" href="./index.html" aria-label="VacancyRank home"
+          ><svg width="34" height="34" viewBox="0 0 42 42" aria-hidden="true">
+            <g fill="none" stroke="#136759" stroke-width="2.2">
+              <path d="M5 8 L20 34 L36 8 M13 21 L29 21" />
+              <circle cx="21" cy="8" r="5" stroke-dasharray="4 2" />
+            </g>
+            <g fill="#136759">
+              <circle cx="5" cy="8" r="4" />
+              <circle cx="36" cy="8" r="4" />
+              <circle cx="20" cy="34" r="4" />
+            </g></svg
+          >VacancyRank</a
+        >
+        <nav>
+          <a href="#benchmark">Benchmark</a><a href="#method">Method</a
+          ><a href="https://github.com/kumagai-group/oxygen_vacancies_db"
+            >Dataset ↗</a
+          >
+        </nav>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="intro">
+        <div>
+          <div class="eyebrow">
+            <i></i> Oxygen vacancies &nbsp; / &nbsp; out-of-fold predictions
+          </div>
+          <h1>Which site would you <em>try first?</em></h1>
+          <p>
+            Choose an oxide and a charge state. Compare a structure-only
+            shortlist with DFT.
+          </p>
+        </div>
+        <div class="controls">
+          <div>
+            <label for="host">Oxide</label
+            ><input
+              id="host"
+              type="search"
+              value="TiO2"
+              spellcheck="false"
+              list="formulas"
+              autocomplete="off"
+            /><datalist id="formulas"></datalist>
+          </div>
+          <div>
+            <span class="label">Charge</span>
+            <div
+              class="switch"
+              id="charge"
+              role="group"
+              aria-label="Vacancy charge"
+            ></div>
+          </div>
+        </div>
+      </div>
+      <div class="presets">
+        <span>Try</span><button data-idx="TiO2:2">Four sites</button
+        ><button data-idx="ZrO2:0">Charge reversal</button
+        ><button data-idx="Tl2Pt2O7:0">Confident miss</button
+        ><button id="sample">Shuffle ↻</button>
+        <span id="status" role="status"></span>
+      </div>
+
+      <section class="duo">
+        <div class="crystal">
+          <div class="cellhead">
+            <div>
+              <h2 id="chemical"></h2>
+              <p id="crystalinfo"></p>
+            </div>
+            <div class="sitechip" id="chip"></div>
+          </div>
+          <canvas
+            id="view"
+            tabindex="0"
+            aria-label="Local oxygen environment. Drag or use arrow keys to rotate."
+          ></canvas>
+          <div class="legend">
+            <span id="elements"></span><button id="reset">Reset angle</button>
+          </div>
+          <div class="footline">
+            <span id="index"></span><span>Drag to rotate ↗</span>
+          </div>
+        </div>
+
+        <div class="decision">
+          <div class="cellhead">
+            <div>
+              <h2>Site ranking</h2>
+              <p>Relative energies · eV</p>
+            </div>
+            <button id="reveal" aria-pressed="true">Hide DFT</button>
+          </div>
+          <div class="key">
+            <span class="pred">Model</span><span class="dft">DFT</span
+            ><span id="fold"></span>
+          </div>
+          <div id="bars"></div>
+          <div class="verdict" aria-live="polite">
+            <strong id="pick"></strong>
+            <p id="note"></p>
+          </div>
+        </div>
+      </section>
+      <p class="fine">
+        Select an oxygen site to inspect up to 12 nearest non-O neighbors within
+        4 Å. Lines connect neighbors to the selected site for orientation.
+        Missing charges failed the dataset filters.
+      </p>
+      <section class="results" id="benchmark">
+        <div class="hrow">
+          <div>
+            <div class="eyebrow">01 &nbsp; / &nbsp; Benchmark</div>
+            <h2>How much does a second try buy?</h2>
+          </div>
+          <div class="switch" id="budget">
+            <button value="one" aria-pressed="true">One site</button
+            ><button value="two">Two sites</button
+            ><button value="auto">Adaptive</button>
+          </div>
+        </div>
+        <div class="stats">
+          <div>
+            <label>Minimum recovered</label><b id="hit"></b
+            ><span id="hits"></span>
+          </div>
+          <div>
+            <label>Mean energy missed</label><b id="regret"></b
+            ><span>Relative to the best candidate</span>
+          </div>
+          <div>
+            <label>Sites shortlisted</label><b id="spend"></b
+            ><span>Of 3,416 possible calculations</span>
+          </div>
+          <div>
+            <label>3+ sites only</label><b id="subset"></b
+            ><span>670 tasks with at least 3 choices</span>
+          </div>
+        </div>
+        <p class="fine" id="policy"></p>
+        <div class="compare">
+          <h3>Same held-out systems, different models</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Scorer</th>
+                <th>Top 1</th>
+                <th>Top 2</th>
+                <th>Mean miss¹</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Random</td>
+                <td>39.2%</td>
+                <td>78.4%</td>
+                <td>234.8 meV</td>
+              </tr>
+              <tr>
+                <td>Ridge</td>
+                <td>60.4%</td>
+                <td>87.6%</td>
+                <td>96.8 meV</td>
+              </tr>
+              <tr>
+                <td>Extra Trees</td>
+                <td><strong>68.8%</strong></td>
+                <td>90.6%</td>
+                <td><strong>67.9 meV</strong></td>
+              </tr>
+              <tr>
+                <td>VacancyRank</td>
+                <td>66.6%</td>
+                <td><strong>91.5%</strong></td>
+                <td>71.8 meV</td>
+              </tr>
+            </tbody>
+          </table>
+          <p class="fine">
+            ¹ Energy missed with one choice. The tree model has the best
+            observed first-choice rate. The 95% paired bootstrap interval for
+            its lead over the neural ensemble includes zero. The viewer above
+            uses the neural ensemble.
+          </p>
+        </div>
+      </section>
+      <section class="methods" id="method">
+        <div>
+          <div class="eyebrow">02 &nbsp; / &nbsp; Method</div>
+          <h2>One charge at a time.</h2>
+          <p>
+            Each model learns differences between oxygen sites in the same oxide
+            and charge state. The lowest score is shifted to zero. The reference
+            energies include the source point-charge and alignment corrections.
+          </p>
+        </div>
+        <div>
+          <h3>What was held out?</h3>
+          <p>
+            All formulas with the same set of elements stay in one fold, across
+            charges and sites. Each displayed score averages five seeds that
+            never trained on that chemical system.
+          </p>
+          <h3>When should I be skeptical?</h3>
+          <p>
+            Groups with shallow states, missing data or flagged reconstructions
+            were excluded. The model cannot identify them in a new crystal.
+            Verify the shortlist with actual defect calculations.
+          </p>
+        </div>
+      </section>
+      <section class="methods" id="audit">
+        <div>
+          <div class="eyebrow">03 &nbsp; / &nbsp; Label audit</div>
+          <h2>One crystal, two references.</h2>
+          <p>
+            In Li<sub>2</sub>SiO<sub>3</sub> at q = +1 the source ML table and
+            the corrected defect records favor different oxygen sites. We use
+            corrected energies within a common host and charge. All values below
+            are relative to the minimum in that column.
+          </p>
+        </div>
+        <div>
+          <h3>Which oxygen wins?</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Site</th>
+                <th>ML table</th>
+                <th>Corrected</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>O1</td>
+                <td><strong>0 eV</strong></td>
+                <td>1.108 eV</td>
+              </tr>
+              <tr>
+                <td>O2</td>
+                <td>0.547 eV</td>
+                <td><strong>0 eV</strong></td>
+              </tr>
+            </tbody>
+          </table>
+          <p>
+            Top choices differ in 363 of 774 charged tasks. All 466 neutral
+            choices agree.
+          </p>
+          <button id="audit-example">Explore this example ↑</button>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        Derived from
+        <a href="https://doi.org/10.1103/PhysRevMaterials.5.123803"
+          >Kumagai, Tsunoda, Takahashi &amp; Oba (2021)</a
+        >
+        · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> ·
+        Structure and energy records filtered, transformed and ranked locally.
+      </div>
+    </footer>
+    <script src="data.js"></script>
+    <script src="explore.js"></script>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.png binary
+*.gz binary
+docs/data.js linguist-generated=true
+benchmarks/*.csv linguist-generated=true
+vacancyrank/data/*.json linguist-generated=true

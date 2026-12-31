@@ -1,0 +1,21 @@
+{
+  "sklearn": "1.8.0",
+  "n": 1240,
+  "metrics": {
+    "top1": 0.6879032,
+    "regret_eV": 0.067905,
+    "within_50meV": 0.7741935,
+    "top2": 0.9064516,
+    "top2_regret_eV": 0.0173097
+  },
+  "network_vs_trees_95ci": {
+    "top1_gain": [
+      -0.051244,
+      0.009315
+    ],
+    "regret_saved_eV": [
+      -0.01538,
+      0.007874
+    ]
+  }
+}

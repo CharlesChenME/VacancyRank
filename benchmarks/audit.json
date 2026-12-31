@@ -1,0 +1,48 @@
+{
+  "source": "e310353ecbf698499c85a5ec5416b76e82dcecfd",
+  "source_hosts": 937,
+  "ml_table_rows": 5047,
+  "hosts": 601,
+  "ranked_groups": 1240,
+  "rows": 3416,
+  "screening": [
+    {
+      "q": 0,
+      "dispositions": {
+        "flagged_by_source": 9,
+        "kept": 466,
+        "missing_defect_energy": 14,
+        "missing_from_ml_release": 1,
+        "only_one_oxygen_orbit": 288,
+        "shallow_or_undetermined": 159
+      },
+      "different_argmin": 0
+    },
+    {
+      "q": 1,
+      "dispositions": {
+        "flagged_by_source": 9,
+        "kept": 459,
+        "missing_defect_energy": 18,
+        "missing_from_ml_release": 10,
+        "only_one_oxygen_orbit": 288,
+        "shallow_or_undetermined": 153
+      },
+      "different_argmin": 206
+    },
+    {
+      "q": 2,
+      "dispositions": {
+        "flagged_by_source": 107,
+        "kept": 315,
+        "missing_defect_energy": 57,
+        "missing_from_ml_release": 76,
+        "only_one_oxygen_orbit": 288,
+        "shallow_or_undetermined": 93,
+        "unmatched_centre": 1
+      },
+      "different_argmin": 157
+    }
+  ],
+  "uncompressed_sha256": "e2e3933c09d2884e05e0c1fc877e01508ec853de898bcc218b21b6ef64832b3f"
+}

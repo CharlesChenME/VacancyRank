@@ -1,0 +1,54 @@
+{
+  "all": {
+    "first": {
+      "n": 1240,
+      "sites": 1240,
+      "hits": 826,
+      "regret_eV": 0.0717745
+    },
+    "two": {
+      "n": 1240,
+      "sites": 2480,
+      "hits": 1135,
+      "regret_eV": 0.0143568
+    },
+    "adaptive": {
+      "n": 1240,
+      "sites": 2065,
+      "hits": 1084,
+      "regret_eV": 0.0221926
+    },
+    "all": {
+      "n": 1240,
+      "sites": 3416,
+      "hits": 1240,
+      "regret_eV": 0.0
+    }
+  },
+  "at_least_three": {
+    "first": {
+      "n": 670,
+      "sites": 670,
+      "hits": 396,
+      "regret_eV": 0.0877071
+    },
+    "two": {
+      "n": 670,
+      "sites": 1340,
+      "hits": 565,
+      "regret_eV": 0.0265709
+    },
+    "adaptive": {
+      "n": 670,
+      "sites": 1187,
+      "hits": 553,
+      "regret_eV": 0.0309843
+    },
+    "all": {
+      "n": 670,
+      "sites": 2276,
+      "hits": 670,
+      "regret_eV": 0.0
+    }
+  }
+}

@@ -1,0 +1,9 @@
+# Direct versions used for the CPU benchmark on Python 3.12, macOS arm64.
+numpy==2.4.6
+scipy==1.16.3
+ase==3.27.0
+spglib==2.7.0
+torch==2.14.1
+scikit-learn==1.8.0
+pytest==9.2.0
+ruff==0.17.8

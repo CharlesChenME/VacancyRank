@@ -1,0 +1,335 @@
+{
+  "all": {
+    "n": 1240,
+    "systems": 519,
+    "metrics": {
+      "random": {
+        "top1": 0.3920699,
+        "regret_eV": 0.2347992,
+        "within_50meV": 0.493414,
+        "top2": 0.7841398,
+        "top2_regret_eV": 0.0576805
+      },
+      "coordination": {
+        "top1": 0.4653226,
+        "regret_eV": 0.2026526,
+        "within_50meV": 0.5596774,
+        "top2": 0.8435484,
+        "top2_regret_eV": 0.0448779
+      },
+      "electrostatic": {
+        "top1": 0.5072581,
+        "regret_eV": 0.143692,
+        "within_50meV": 0.6032258,
+        "top2": 0.8217742,
+        "top2_regret_eV": 0.0416472
+      },
+      "ridge": {
+        "top1": 0.6040323,
+        "regret_eV": 0.0967663,
+        "within_50meV": 0.6967742,
+        "top2": 0.8758065,
+        "top2_regret_eV": 0.0230345
+      },
+      "network": {
+        "top1": 0.666129,
+        "regret_eV": 0.0717745,
+        "within_50meV": 0.7596774,
+        "top2": 0.9153226,
+        "top2_regret_eV": 0.0143568
+      }
+    }
+  },
+  "by_charge": {
+    "0": {
+      "n": 466,
+      "systems": 413,
+      "metrics": {
+        "random": {
+          "top1": 0.3871602,
+          "regret_eV": 0.2174964,
+          "within_50meV": 0.5044707,
+          "top2": 0.7743205,
+          "top2_regret_eV": 0.0527414
+        },
+        "coordination": {
+          "top1": 0.4506438,
+          "regret_eV": 0.1948601,
+          "within_50meV": 0.5643777,
+          "top2": 0.8133047,
+          "top2_regret_eV": 0.0429522
+        },
+        "electrostatic": {
+          "top1": 0.4227468,
+          "regret_eV": 0.1772623,
+          "within_50meV": 0.5364807,
+          "top2": 0.776824,
+          "top2_regret_eV": 0.0527936
+        },
+        "ridge": {
+          "top1": 0.5236052,
+          "regret_eV": 0.1231431,
+          "within_50meV": 0.6309013,
+          "top2": 0.8519313,
+          "top2_regret_eV": 0.025502
+        },
+        "network": {
+          "top1": 0.6030043,
+          "regret_eV": 0.0929186,
+          "within_50meV": 0.7274678,
+          "top2": 0.8862661,
+          "top2_regret_eV": 0.0207272
+        }
+      }
+    },
+    "1": {
+      "n": 459,
+      "systems": 410,
+      "metrics": {
+        "random": {
+          "top1": 0.3899782,
+          "regret_eV": 0.2155569,
+          "within_50meV": 0.4851126,
+          "top2": 0.7799564,
+          "top2_regret_eV": 0.0518817
+        },
+        "coordination": {
+          "top1": 0.4727669,
+          "regret_eV": 0.1878126,
+          "within_50meV": 0.5555556,
+          "top2": 0.8453159,
+          "top2_regret_eV": 0.0439984
+        },
+        "electrostatic": {
+          "top1": 0.5511983,
+          "regret_eV": 0.1018159,
+          "within_50meV": 0.6492375,
+          "top2": 0.8366013,
+          "top2_regret_eV": 0.0296634
+        },
+        "ridge": {
+          "top1": 0.6666667,
+          "regret_eV": 0.0690329,
+          "within_50meV": 0.751634,
+          "top2": 0.8845316,
+          "top2_regret_eV": 0.0185716
+        },
+        "network": {
+          "top1": 0.7167756,
+          "regret_eV": 0.0480688,
+          "within_50meV": 0.7930283,
+          "top2": 0.91939,
+          "top2_regret_eV": 0.0095881
+        }
+      }
+    },
+    "2": {
+      "n": 315,
+      "systems": 285,
+      "metrics": {
+        "random": {
+          "top1": 0.402381,
+          "regret_eV": 0.2884351,
+          "within_50meV": 0.4891534,
+          "top2": 0.8047619,
+          "top2_regret_eV": 0.0734369
+        },
+        "coordination": {
+          "top1": 0.4761905,
+          "regret_eV": 0.2358046,
+          "within_50meV": 0.5587302,
+          "top2": 0.8857143,
+          "top2_regret_eV": 0.0490083
+        },
+        "electrostatic": {
+          "top1": 0.568254,
+          "regret_eV": 0.1550486,
+          "within_50meV": 0.6349206,
+          "top2": 0.8666667,
+          "top2_regret_eV": 0.0426198
+        },
+        "ridge": {
+          "top1": 0.631746,
+          "regret_eV": 0.098157,
+          "within_50meV": 0.7142857,
+          "top2": 0.8984127,
+          "top2_regret_eV": 0.0258871
+        },
+        "network": {
+          "top1": 0.6857143,
+          "regret_eV": 0.0750372,
+          "within_50meV": 0.7587302,
+          "top2": 0.952381,
+          "top2_regret_eV": 0.0118815
+        }
+      }
+    }
+  },
+  "by_size": {
+    "2": {
+      "n": 570,
+      "systems": 251,
+      "metrics": {
+        "random": {
+          "top1": 0.5,
+          "regret_eV": 0.1843249,
+          "within_50meV": 0.5929825,
+          "top2": 1.0,
+          "top2_regret_eV": 0.0
+        },
+        "coordination": {
+          "top1": 0.5298246,
+          "regret_eV": 0.1795684,
+          "within_50meV": 0.6070175,
+          "top2": 1.0,
+          "top2_regret_eV": 0.0
+        },
+        "electrostatic": {
+          "top1": 0.5894737,
+          "regret_eV": 0.1302289,
+          "within_50meV": 0.6807018,
+          "top2": 1.0,
+          "top2_regret_eV": 0.0
+        },
+        "ridge": {
+          "top1": 0.6684211,
+          "regret_eV": 0.0845997,
+          "within_50meV": 0.7578947,
+          "top2": 1.0,
+          "top2_regret_eV": 0.0
+        },
+        "network": {
+          "top1": 0.754386,
+          "regret_eV": 0.0530468,
+          "within_50meV": 0.8315789,
+          "top2": 1.0,
+          "top2_regret_eV": 0.0
+        }
+      }
+    },
+    "3": {
+      "n": 404,
+      "systems": 186,
+      "metrics": {
+        "random": {
+          "top1": 0.3333333,
+          "regret_eV": 0.2555317,
+          "within_50meV": 0.4661716,
+          "top2": 0.6666667,
+          "top2_regret_eV": 0.0797695
+        },
+        "coordination": {
+          "top1": 0.4009901,
+          "regret_eV": 0.2034879,
+          "within_50meV": 0.5420792,
+          "top2": 0.759901,
+          "top2_regret_eV": 0.0482945
+        },
+        "electrostatic": {
+          "top1": 0.4678218,
+          "regret_eV": 0.146539,
+          "within_50meV": 0.5990099,
+          "top2": 0.7425743,
+          "top2_regret_eV": 0.0682242
+        },
+        "ridge": {
+          "top1": 0.5569307,
+          "regret_eV": 0.0955958,
+          "within_50meV": 0.6732673,
+          "top2": 0.8019802,
+          "top2_regret_eV": 0.0324308
+        },
+        "network": {
+          "top1": 0.6113861,
+          "regret_eV": 0.0748856,
+          "within_50meV": 0.730198,
+          "top2": 0.8613861,
+          "top2_regret_eV": 0.0206168
+        }
+      }
+    },
+    "4": {
+      "n": 266,
+      "systems": 136,
+      "metrics": {
+        "random": {
+          "top1": 0.25,
+          "regret_eV": 0.3114698,
+          "within_50meV": 0.3214286,
+          "top2": 0.5,
+          "top2_regret_eV": 0.1477331
+        },
+        "coordination": {
+          "top1": 0.424812,
+          "regret_eV": 0.2508501,
+          "within_50meV": 0.4849624,
+          "top2": 0.6353383,
+          "top2_regret_eV": 0.1358559
+        },
+        "electrostatic": {
+          "top1": 0.3909774,
+          "regret_eV": 0.1682173,
+          "within_50meV": 0.443609,
+          "top2": 0.5601504,
+          "top2_regret_eV": 0.0905262
+        },
+        "ridge": {
+          "top1": 0.537594,
+          "regret_eV": 0.1246156,
+          "within_50meV": 0.6015038,
+          "top2": 0.7218045,
+          "top2_regret_eV": 0.0581228
+        },
+        "network": {
+          "top1": 0.5601504,
+          "regret_eV": 0.1071803,
+          "within_50meV": 0.6503759,
+          "top2": 0.8157895,
+          "top2_regret_eV": 0.0356139
+        }
+      }
+    }
+  },
+  "paired_95ci": {
+    "random": {
+      "top1_gain": [
+        0.243821,
+        0.302535
+      ],
+      "regret_saved_eV": [
+        0.143433,
+        0.18186
+      ]
+    },
+    "coordination": {
+      "top1_gain": [
+        0.158636,
+        0.242268
+      ],
+      "regret_saved_eV": [
+        0.104518,
+        0.15876
+      ]
+    },
+    "electrostatic": {
+      "top1_gain": [
+        0.118947,
+        0.199045
+      ],
+      "regret_saved_eV": [
+        0.050458,
+        0.095654
+      ]
+    },
+    "ridge": {
+      "top1_gain": [
+        0.024776,
+        0.09764
+      ],
+      "regret_saved_eV": [
+        0.011801,
+        0.037412
+      ]
+    }
+  }
+}

@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vacancyrank"
+version = "0.1.0"
+description = "Rank inequivalent oxygen sites for vacancy calculations from an ordered oxide structure."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26,<3", "ase>=3.24,<4", "spglib>=2.5,<3"]
+
+[project.optional-dependencies]
+train = ["torch>=2.2,<3", "scikit-learn>=1.5,<2"]
+dev = ["pytest>=8", "ruff>=0.9"]
+
+[project.scripts]
+vacancyrank = "vacancyrank.cli:main"
+
+[tool.setuptools]
+packages = ["vacancyrank"]
+
+[tool.setuptools.package-data]
+vacancyrank = ["data/*.json", "data/*.gz", "data/*.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9","F","I","B","UP"]
