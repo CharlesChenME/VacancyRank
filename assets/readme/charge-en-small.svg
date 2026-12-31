@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="356" height="236" viewBox="0 0 356 236" role="img" aria-labelledby="title caption" lang="en">
+<title id="title">Energy difference between the two sites in ZrO₂</title><desc id="caption">ΔE = E(O1) − E(O2), eV. 0  DFT +0.088   VacancyRank +0.128  ·  +1  DFT −0.410   VacancyRank −0.248  ·  +2  DFT −0.774   VacancyRank −0.541</desc>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,"PingFang SC","Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+.fg{fill:#1f2935}.muted{fill:#586572}.ref{fill:#0a7976}.dim{fill:#8292a5}.rule{stroke:#dbe2e8}.axis{stroke:#9aa8b6}.zero{stroke:#8595a3}.stem{stroke:#9db7d7}.mark{fill:#225db7}.dot{fill:#fff;stroke:#718399;stroke-width:1.75}.level{stroke:#a8b7c8}
+@media(prefers-color-scheme:dark){.fg{fill:#edf3f9}.muted{fill:#abb9c8}.ref{fill:#4ac2b6}.dim{fill:#829bb9}.rule{stroke:#293644}.axis{stroke:#728194}.zero{stroke:#76879b}.stem{stroke:#557fae}.mark{fill:#76b4ff}.dot{fill:#0d1117;stroke:#b8c5d5}.level{stroke:#7387a0}}
+</style>
+<text class="fg" x="1" y="17" font-size="12.4" text-anchor="start" font-weight="570">ΔE = E(O1) − E(O2)  (eV)</text>
+<rect class="ref" x="184" y="9" width="11" height="7" rx="1.8"/>
+<text class="muted" x="200" y="17" font-size="12" text-anchor="start" font-weight="540">DFT</text>
+<rect class="dim" x="240" y="9" width="11" height="7" rx="1.8"/>
+<text class="muted" x="256" y="17" font-size="12" text-anchor="start" font-weight="540">VacancyRank</text>
+<path class="rule" fill="none" stroke-width="1" d="M1 31.5 L355 31.5"/>
+<text class="fg" x="1" y="65" font-size="12" text-anchor="start" font-weight="560">q = 0</text>
+<rect class="ref" x="233" y="47" width="15.82" height="7" rx="1.6"/>
+<text class="fg" x="255.82" y="54.9" font-size="12" text-anchor="start" font-weight="560">+0.088</text>
+<rect class="dim" x="233" y="64" width="22.83" height="7" rx="1.6"/>
+<text class="muted" x="262.83000000000004" y="71.9" font-size="12" text-anchor="start" font-weight="450">+0.128</text>
+<path class="rule" fill="none" stroke-width="1" d="M1 86.5 L355 86.5"/>
+<text class="fg" x="1" y="120" font-size="12" text-anchor="start" font-weight="560">q = +1</text>
+<rect class="ref" x="159.66" y="102" width="73.34" height="7" rx="1.6"/>
+<text class="fg" x="152.66" y="109.9" font-size="12" text-anchor="end" font-weight="560">−0.410</text>
+<rect class="dim" x="188.63" y="119" width="44.37" height="7" rx="1.6"/>
+<text class="muted" x="181.63" y="126.9" font-size="12" text-anchor="end" font-weight="450">−0.248</text>
+<path class="rule" fill="none" stroke-width="1" d="M1 141.5 L355 141.5"/>
+<text class="fg" x="1" y="175" font-size="12" text-anchor="start" font-weight="560">q = +2</text>
+<rect class="ref" x="94.38" y="157" width="138.62" height="7" rx="1.6"/>
+<text class="fg" x="87.38" y="164.9" font-size="12" text-anchor="end" font-weight="560">−0.774</text>
+<rect class="dim" x="136.16" y="174" width="96.84" height="7" rx="1.6"/>
+<text class="muted" x="129.16" y="181.9" font-size="12" text-anchor="end" font-weight="450">−0.541</text>
+<path class="zero" fill="none" stroke-width="1" d="M233 32 L233 195"/>
+<path class="rule" fill="none" stroke-width="1" d="M1 195.5 L355 195.5"/>
+<text class="ref" x="224" y="219" font-size="12" text-anchor="end" font-weight="550">← O1 lower</text>
+<text class="ref" x="242" y="219" font-size="12" text-anchor="start" font-weight="550">O2 lower →</text>
+</svg>

@@ -1,25 +1,35 @@
-# VacancyRank  [![Tests](https://github.com/CharlesChenME/VacancyRank/actions/workflows/test.yml/badge.svg)](https://github.com/CharlesChenME/VacancyRank/actions/workflows/test.yml)
+<p><a href="https://charleschenme.github.io/VacancyRank/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CharlesChenME/VacancyRank/main/assets/readme/en-night-small.webp"><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/CharlesChenME/VacancyRank/main/assets/readme/en-day-small.webp"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CharlesChenME/VacancyRank/main/assets/readme/en-night.webp"><img width="100%" src="https://raw.githubusercontent.com/CharlesChenME/VacancyRank/main/assets/readme/en-day.webp" alt="VacancyRank. Which oxygen site goes first? The copper ring marks O1, a site with three zirconium neighbours in ZrO₂. Open the interactive demo."></picture></a></p>
 
-**Which oxygen site would you remove first?** Give VacancyRank an ordered oxide and a vacancy charge. It finds symmetry-inequivalent oxygen sites, ranks them and can export unrelaxed vacancy structures for a DFT follow-up.
+**[Try the demo](https://charleschenme.github.io/VacancyRank/)** · [中文](README.zh-CN.md) · [Methods](METHODS.md) · [Predictions](benchmarks/predictions.csv)
 
-**601 oxide structures** · **1,240 decisions** · **519 held-out chemical systems across five folds** · **CPU inference**
+Give VacancyRank an oxide crystal and a vacancy charge. It ranks the distinct oxygen sites with a model trained in PyTorch and can export candidate structures for density functional theory (DFT) calculations.
 
-**[Open interactive demo →](https://charleschenme.github.io/VacancyRank/)** · [中文说明](README.zh-CN.md) · [Data and label audit](DATA.md) · [Methods and limitations](METHODS.md) · [All held-out predictions](benchmarks/predictions.csv)
+The first two picks included the lowest-energy site in **565 of 670 tests (84.3%)** with three or four candidates. Inference runs on a CPU.
 
-[![The offline explorer displays the oxygen environment of TiO2 and compares the four predicted site scores with corrected DFT energies.](docs/assets/explorer.png)](https://charleschenme.github.io/VacancyRank/)
+## One crystal, two answers
 
-### Try it in a minute
+In [ZrO₂](examples/ZrO2.cif), the copper ring marks O1, an oxygen site with three zirconium neighbours. O2 has four. A neutral vacancy costs less to form at **O2**. At +1 and +2, **O1** is favoured.
 
-Download or clone this repository. Open [docs/index.html](docs/index.html) **from the downloaded folder** in a browser. The explorer works offline with no server. It replays held-out predictions. The command line below scores new files.
+<p><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/CharlesChenME/VacancyRank/main/assets/readme/charge-en-small.svg"><img width="100%" src="https://raw.githubusercontent.com/CharlesChenME/VacancyRank/main/assets/readme/charge-en.svg" alt="Energy of O1 relative to O2 in ZrO₂. At charges 0, +1 and +2, DFT gives +0.088, −0.410 and −0.774 eV. VacancyRank predicts +0.128, −0.248 and −0.541 eV."></picture></p>
 
-- **TiO₂, +2** — rotate the local environment, select another site, then hide or reveal the DFT results.
-- **ZrO₂** — switch from neutral to +2. The preferred site changes.
-- **Tl₂Pt₂O₇, neutral** — all five networks pick the wrong site. The miss is 1.286 eV.
-- **Li₂SiO₃, +1** — see why the energy reference can reverse a ranking in the [label audit](DATA.md#one-ranking-that-changes).
+Select **Charge reversal** in the [explorer](https://charleschenme.github.io/VacancyRank/) and switch from 0 to +2. The model picks the right site at all three charges. At +2, it underestimates the energy difference, predicting 0.541 eV against 0.774 eV from DFT.
 
-### Run your own structure
+<details>
+<summary>Three more cases to try in the demo</summary>
 
-From the repository root with Python 3.10+ in a fresh virtual environment, run
+[![The explorer compares four oxygen sites in TiO₂ with the DFT results.](docs/assets/explorer.png)](https://charleschenme.github.io/VacancyRank/)
+
+- **TiO₂, +2** · Hide the DFT results, rotate the structure and pick one of four sites. Reveal the energies to check your choice.
+- **Tl₂Pt₂O₇, neutral** · All five networks choose O1. O2 is lower by 1.286 eV. Unanimity can be misleading.
+- **Li₂SiO₃, +1** · A change of energy reference reverses the order. [Inspect the two records.](DATA.md#one-ranking-that-changes)
+
+</details>
+
+The explorer replays saved predictions. Download the repository and open [docs/index.html](docs/index.html) to use it offline. Use the command line for a new structure.
+
+## Rank a structure
+
+Run these commands from the repository root in a fresh Python 3.10+ environment.
 
 ```bash
 python -m pip install .
@@ -27,6 +37,8 @@ vacancyrank rank examples/TiO2.cif -q 2
 vacancyrank rank examples/TiO2.cif -q 2 --top 2 --export runs/ti-shortlist
 vacancyrank replay Li2SiO3 -q 1 --json
 ```
+
+The first ranking command gives the following result for C2/m TiO₂.
 
 ```text
 O-Ti  q=+2  |  fold 0  |  5 networks
@@ -37,30 +49,42 @@ O1        48      24          0.8389       0
 O4        96      24          0.9118       0
 ```
 
-Here O3 means a symmetry orbit in this particular C2/m TiO₂ supercell. Atom 72 is its representative in the zero-based parsed input. Site labels can change after reordering atoms. `--export` creates a new directory, one VASP geometry per choice and a JSON manifest. Each file removes one oxygen from the input cell. **Set the physical cell size, charge, spin, functional and correction scheme yourself.** A POSCAR carries no vacancy charge.
+**O3** is a set of 24 symmetry-equivalent oxygen atoms. Its representative is atom 72 in the parsed structure, counting from zero. Reordering atoms can change the labels. Four of the five networks chose O3 first.
 
-Supported input is one ordered, periodic CIF or POSCAR with elements from [this list](vacancyrank/data/elements.json). The coverage is narrow. **Fe is absent.** A single oxygen orbit gives no ranking decision. Use `--symprec` in Å for the spglib symmetry tolerance, default 0.001. Check the detected orbits if using noisy experimental coordinates.
+`--export` writes one unrelaxed VASP geometry per choice and a JSON manifest to a new directory. Each geometry omits one oxygen. **A POSCAR carries no vacancy charge.** Choose the supercell, electron count, spin, functional and finite-size corrections before running DFT.
 
-### What the benchmark says
+Use a single ordered, periodic CIF or POSCAR with [supported elements](vacancyrank/data/elements.json). **Fe is outside this model’s coverage.** A single oxygen orbit leaves no choice to rank. For noisy coordinates, check the symmetry groups and adjust `--symprec` if necessary. The default is 0.001 Å.
 
-One test case is a complete set of inequivalent sites for **one host at one fixed charge**. Success means the shortlist includes the minimum corrected DFT energy. Mean miss is the DFT energy penalty for selecting only the first site. Every method sees the same candidate sets.
+## What the model learns
 
-| Method | First choice | Two choices | Mean miss |
-|---|---:|---:|---:|
-| Uniform random, exact expectation | 39.2% | 78.4% | 234.8 meV |
+**The energy reference matters.** In [the source data](DATA.md#one-ranking-that-changes), two energy conventions select different minima in **363 of 774 charged cases** and agree in all 466 neutral cases. I reconstructed the corrected energies from the formation energy, point-charge term and alignment term, then subtracted the minimum for each crystal and charge.
+
+**Training and inference.** ASE reads the structure and spglib finds the symmetry-inequivalent sites. A [PyTorch network](vacancyrank/fit.py) learns energy differences between pairs of sites from [55 features](vacancyrank/features.py) of the pristine structure, with a separate output for each charge. The CLI averages five networks using the bundled weights. It runs without PyTorch.
+
+## How often does the shortlist work?
+
+The benchmark covers **1,240 decisions across 601 oxides**. All structures, sites and charges sharing an element set stay together in one of five folds. Each of the 519 chemical systems is held out once.
+
+A hit means the chosen site or pair includes the corrected DFT minimum. Mean miss is the average energy penalty for trying only the first site.
+
+| Method | Top 1 | Top 2 | Mean miss |
+|:--|--:|--:|--:|
+| Random, exact expectation | 39.2% | 78.4% | 234.8 meV |
 | Lowest smooth coordination | 46.5% | 84.4% | 202.7 meV |
 | Lowest local potential proxy | 50.7% | 82.2% | 143.7 meV |
 | Pairwise ridge | 60.4% | 87.6% | 96.8 meV |
 | Pairwise Extra Trees | **68.8%** | 90.6% | **67.9 meV** |
-| VacancyRank · five-seed neural ensemble | 66.6% | **91.5%** | 71.8 meV |
+| VacancyRank | 66.6% | **91.5%** | 71.8 meV |
 
-The neural model finds the minimum first in **826 of 1,240** decisions. Extra Trees has a higher observed first-choice rate. The network's paired 95% interval versus trees spans **−5.1 to +0.9 percentage points**. There is no clear winner between these two on this test.
+**With one calculation per case**, Extra Trees has the best observed hit rate. VacancyRank gets 826 of 1,240 first choices right. The paired 95% bootstrap interval for the difference against trees runs from −5.1 to +0.9 percentage points, so the lead is uncertain.
 
-**The two-choice number needs a denominator.** There are 570 cases with only two sites. Restricting evaluation to the 670 cases with three or four options, two neural picks recover **565 minima (84.3%)**. These are retrospective site counts. No DFT wall-time savings were measured.
+**With two calculations per case**, the 570 cases with only two candidates are guaranteed hits. Removing them brings the neural model’s coverage from 91.5% to **84.3%**. These are retrospective site counts. DFT wall time was not measured.
 
-### Reproduce the experiment
+[Benchmark details](METHODS.md#evaluation-contract) · [Per-site results](benchmarks/predictions.csv) · [Tree baseline](benchmarks/trees.json)
 
-The compact source-derived structures, reference labels and fold checkpoints are included. No model download, CUDA, external API or license for a DFT code is needed.
+## Reproduce the experiment
+
+The repository includes filtered structures, reference labels and checkpoints for each fold. Replay runs without a model download, CUDA or DFT software. To match the tested Python 3.12 environment, add `-c constraints.txt` to the install command.
 
 ```bash
 python -m pip install ".[train,dev]"
@@ -71,10 +95,10 @@ python -m tools.replay --weights runs/new/weights.json --out runs/new --demo run
 python -m tools.trees --out runs/trees
 ```
 
-For the tested Python 3.12 environment, add `-c constraints.txt` to the install command. See [METHODS](METHODS.md) for the architecture, split, bootstrap, failure cases and inference contract. [DATA](DATA.md) describes how to rebuild from the original release.
+[Test runs](https://github.com/CharlesChenME/VacancyRank/actions/workflows/test.yml) · [Data audit](DATA.md) · [Rebuild the dataset](DATA.md#rebuild-from-source) · [Model and limitations](METHODS.md)
 
-### Scope and credit
+## Scope and credit
 
-This is a screening aid for ordering calculations. Scores are relative within a single host and charge. The project does not estimate equilibrium charge states, absolute formation energies, polaron configurations or stability in service. Training used filtered calculations on relaxed oxide structures. Candidate reconstructions and shallow states remain real risks in new structures.
+Scores compare sites within one crystal at a fixed charge. Comparing rows cannot tell you which charge is stable. The model cannot estimate absolute formation energies, charge transition levels, equilibrium concentrations, polaron configurations or stability in service. The dataset filters out some reconstructions and shallow states that can still occur in new calculations. Verify the shortlist with DFT.
 
-Structures and reference data are adapted from [Kumagai, Tsunoda, Takahashi & Oba (2021)](https://doi.org/10.1103/PhysRevMaterials.5.123803), [oxygen vacancy database](https://github.com/kumagai-group/oxygen_vacancies_db), under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes include filtering, energy reconstruction, relative shifts, conversion and ranking. See [DATA.md](DATA.md) for provenance and attribution.
+Structures, energy records and the illustrated ZrO₂ environment are adapted from [Kumagai, Tsunoda, Takahashi & Oba (2021)](https://doi.org/10.1103/PhysRevMaterials.5.123803) and their [oxygen vacancy database](https://github.com/kumagai-group/oxygen_vacancies_db) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Changes](DATA.md) include filtering, energy reconstruction, relative shifts, conversion and ranking. The illustration shows a stylised fragment of the pristine structure around O1.
