@@ -1,4 +1,4 @@
-<p><a href="https://charleschenme.github.io/VacancyRank/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CharlesChenME/VacancyRank/main/assets/readme/zh-night-small.webp"><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/CharlesChenME/VacancyRank/main/assets/readme/zh-day-small.webp"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CharlesChenME/VacancyRank/main/assets/readme/zh-night.webp"><img width="100%" src="https://raw.githubusercontent.com/CharlesChenME/VacancyRank/main/assets/readme/zh-day.webp" alt="VacancyRank · 氧空位排序。铜色圆环标出 ZrO₂ 中与三个锆原子相邻的 O1 位点。打开交互演示。"></picture></a></p>
+<p><a href="https://charleschenme.github.io/VacancyRank/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CharlesChenME/VacancyRank/main/assets/readme/zh-night-small.webp?v=69b9d4e0c4"><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/CharlesChenME/VacancyRank/main/assets/readme/zh-day-small.webp?v=2347fb848a"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CharlesChenME/VacancyRank/main/assets/readme/zh-night.webp?v=912a373f1a"><img width="100%" src="https://raw.githubusercontent.com/CharlesChenME/VacancyRank/main/assets/readme/zh-day.webp?v=a133a2700a" alt="VacancyRank · 氧空位排序。橙色标出 ZrO₂ 中的两种氧位点，空着的 O1 与三个锆原子相邻，实心的 O2 与四个锆原子相邻。打开交互演示。"></picture></a></p>
 
 **[打开演示](https://charleschenme.github.io/VacancyRank/)** · [English](README.md) · [方法](METHODS.md) · [逐位点预测](benchmarks/predictions.csv)
 
@@ -8,9 +8,9 @@
 
 ## 电荷态改变，首选位点反转
 
-在 [ZrO₂](examples/ZrO2.cif) 中，铜色圆环标出的 O1 位点有三个近邻锆原子，O2 有四个。在 **O2** 形成中性空位所需的能量更低。电荷变为 +1 或 +2 时，**O1** 的能量更低。
+在 [ZrO₂](examples/ZrO2.cif) 中，O1 有三个近邻锆原子，O2 有四个。主图左侧的橙色标记表示 O1 处的空位，右侧的橙色实心球表示 O2 处的氧原子。在 **O2** 形成中性空位所需的能量更低。电荷变为 +1 或 +2 时，**O1** 的能量更低。
 
-<p><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/CharlesChenME/VacancyRank/main/assets/readme/charge-zh-small.svg"><img width="100%" src="https://raw.githubusercontent.com/CharlesChenME/VacancyRank/main/assets/readme/charge-zh.svg" alt="ZrO₂ 中 O1 相对 O2 的能量差。电荷为 0、+1、+2 时，DFT 分别得到 +0.088、−0.410、−0.774 eV，模型分别给出 +0.128、−0.248、−0.541 eV。"></picture></p>
+<p><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/CharlesChenME/VacancyRank/main/assets/readme/charge-zh-small.svg?v=d9b2de8f3c"><img width="100%" src="https://raw.githubusercontent.com/CharlesChenME/VacancyRank/main/assets/readme/charge-zh.svg?v=a9d74a14b3" alt="ZrO₂ 中 O1 相对 O2 的能量差。电荷为 0、+1、+2 时，DFT 分别得到 +0.088、−0.410、−0.774 eV，模型分别给出 +0.128、−0.248、−0.541 eV。"></picture></p>
 
 在[交互演示](https://charleschenme.github.io/VacancyRank/)里选择 **Charge reversal**，把电荷从 0 切换到 +2。模型在三个电荷态下都排对了次序，但在 +2 时低估了两位点的能量差，预测为 0.541 eV，DFT 参考值为 0.774 eV。
 
@@ -101,4 +101,4 @@ python -m tools.trees --out runs/trees
 
 本项目只比较同一晶体、同一电荷态下各位点的相对能量，不能跨行判断哪个电荷态更稳定。它无法给出绝对形成能、平衡缺陷浓度、极化子局域态、电荷转变能级或服役稳定性。筛选训练数据时剔除的部分异常重构和浅能级情况，在新计算中仍可能出现。最终结果需要用 DFT 核验。
 
-晶体结构、能量记录和主图中的 ZrO₂ 局域环境改编自 [Kumagai、Tsunoda、Takahashi 和 Oba 的论文](https://doi.org/10.1103/PhysRevMaterials.5.123803)及其[氧空位数据库](https://github.com/kumagai-group/oxygen_vacancies_db)，遵循 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。[处理步骤](DATA.md)包括筛选、重建能量、计算相对值、格式转换与排序。主图根据移除氧之前的晶体结构绘制，示意 O1 周围的局域环境。
+晶体结构、能量记录和主图中的 ZrO₂ 局域环境改编自 [Kumagai、Tsunoda、Takahashi 和 Oba 的论文](https://doi.org/10.1103/PhysRevMaterials.5.123803)及其[氧空位数据库](https://github.com/kumagai-group/oxygen_vacancies_db)，遵循 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。[处理步骤](DATA.md)包括筛选、重建能量、计算相对值、格式转换与排序。主图沿用体相原子坐标，示意从 O1 位点移除一个氧原子后、结构弛豫前的局域环境。

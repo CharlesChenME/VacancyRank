@@ -2,8 +2,8 @@
 <title id="title">Energy difference between the two sites in ZrO₂</title><desc id="caption">ΔE = E(O1) − E(O2), eV. 0  DFT +0.088   VacancyRank +0.128  ·  +1  DFT −0.410   VacancyRank −0.248  ·  +2  DFT −0.774   VacancyRank −0.541</desc>
 <style>
 text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,"PingFang SC","Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
-.fg{fill:#1f2935}.muted{fill:#586572}.ref{fill:#0a7976}.dim{fill:#8292a5}.rule{stroke:#dbe2e8}.axis{stroke:#9aa8b6}.zero{stroke:#8595a3}.stem{stroke:#9db7d7}.mark{fill:#225db7}.dot{fill:#fff;stroke:#718399;stroke-width:1.75}.level{stroke:#a8b7c8}
-@media(prefers-color-scheme:dark){.fg{fill:#edf3f9}.muted{fill:#abb9c8}.ref{fill:#4ac2b6}.dim{fill:#829bb9}.rule{stroke:#293644}.axis{stroke:#728194}.zero{stroke:#76879b}.stem{stroke:#557fae}.mark{fill:#76b4ff}.dot{fill:#0d1117;stroke:#b8c5d5}.level{stroke:#7387a0}}
+.fg{fill:#1f2935}.muted{fill:#586572}.ref{fill:#35629f}.dim{fill:#8292a5}.rule{stroke:#dbe2e8}.axis{stroke:#9aa8b6}.zero{stroke:#8595a3}.stem{stroke:#9db7d7}.mark{fill:#3f6ca8}.hot{fill:#e8501c}.hott{fill:#c2410c}.dot{fill:#fff;stroke:#718399;stroke-width:1.75}.level{stroke:#a8b7c8}
+@media(prefers-color-scheme:dark){.fg{fill:#edf3f9}.muted{fill:#abb9c8}.ref{fill:#86ace0}.dim{fill:#829bb9}.rule{stroke:#293644}.axis{stroke:#728194}.zero{stroke:#76879b}.stem{stroke:#557fae}.mark{fill:#86ace0}.hot{fill:#ff6e36}.hott{fill:#ff8a52}.dot{fill:#0d1117;stroke:#b8c5d5}.level{stroke:#7387a0}}
 </style>
 <text class="fg" x="1" y="17" font-size="12.4" text-anchor="start" font-weight="570">ΔE = E(O1) − E(O2)  (eV)</text>
 <rect class="ref" x="184" y="9" width="11" height="7" rx="1.8"/>
