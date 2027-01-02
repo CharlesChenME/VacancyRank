@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="832" height="276" viewBox="0 0 832 276" role="img" aria-labelledby="title caption" lang="en">
+<title id="title">Hit rates across 1,240 held-out ranking decisions</title><desc id="caption">1,240 held-out oxygen-vacancy ranking decisions (601 oxides). VacancyRank: Top-1 66.6%, Top-2 91.5%, mean miss 71.8 meV · Pairwise Extra Trees: Top-1 68.8%, Top-2 90.6%, mean miss 67.9 meV · Pairwise ridge: Top-1 60.4%, Top-2 87.6%, mean miss 96.8 meV · Local potential proxy: Top-1 50.7%, Top-2 82.2%, mean miss 143.7 meV · Smooth coordination: Top-1 46.5%, Top-2 84.4%, mean miss 202.7 meV · Random expectation: Top-1 39.2%, Top-2 78.4%, mean miss 234.8 meV</desc>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,"PingFang SC","Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+.fg{fill:#edf3f9}.muted{fill:#abb9c8}.ref{fill:#86ace0}.dim{fill:#829bb9}.rule{stroke:#293644}.rule2{stroke:#1f2a36}.axis{stroke:#728194}.zero{stroke:#76879b}.stem{stroke:#557fae}.stemhot{stroke:#a35235}.mark{fill:#86ace0}.hot{fill:#ff6e36}.hott{fill:#ff8a52}.dot{fill:#0d1117;stroke:#b8c5d5;stroke-width:1.75}.dothot{fill:#0d1117;stroke:#ff6e36;stroke-width:1.9}.level{stroke:#7387a0}.hirow{fill:#1e1614}
+</style>
+<text class="fg" x="2" y="17" font-size="15" text-anchor="start" font-weight="570">Hit rate · 1,240 held-out decisions</text>
+<circle class="mark" cx="472" cy="12.5" r="4.8"/>
+<text class="fg" x="485" y="17" font-size="14.2" text-anchor="start" font-weight="560">Top 1</text>
+<circle class="dot" cx="576" cy="12.5" r="4.8"/>
+<text class="muted" x="589" y="17" font-size="14.2" text-anchor="start" font-weight="520">Top 2</text>
+<text class="muted" x="828" y="17" font-size="14.2" text-anchor="end" font-weight="520">Mean miss</text>
+<path class="rule" fill="none" stroke-width="1" d="M2 32 L830 32"/>
+<path class="rule2" fill="none" stroke-width="1" d="M317.71 33 L317.71 245"/>
+<text class="muted" x="317.71" y="266" font-size="13" text-anchor="middle" font-weight="460">40%</text>
+<path class="rule2" fill="none" stroke-width="1" d="M437.14 33 L437.14 245"/>
+<text class="muted" x="437.14" y="266" font-size="13" text-anchor="middle" font-weight="460">60%</text>
+<path class="rule2" fill="none" stroke-width="1" d="M556.57 33 L556.57 245"/>
+<text class="muted" x="556.57" y="266" font-size="13" text-anchor="middle" font-weight="460">80%</text>
+<path class="rule2" fill="none" stroke-width="1" d="M676 33 L676 245"/>
+<text class="muted" x="676" y="266" font-size="13" text-anchor="middle" font-weight="460">100%</text>
+<rect class="hirow" x="0" y="43.5" width="832" height="29" rx="4"/>
+<text class="hott" x="6" y="63" font-size="14.2" text-anchor="start" font-weight="620">VacancyRank</text>
+<path d="M476.63 58 L625.44 58" class="stemhot" stroke-width="2.6"/>
+<circle class="hot" cx="476.63" cy="58" r="5.3"/>
+<circle class="dothot" cx="625.44" cy="58" r="4.8"/>
+<text class="hott" x="466.63" y="62.6" font-size="13.6" text-anchor="end" font-weight="640">66.6%</text>
+<text class="hott" x="635.44" y="62.6" font-size="13.6" text-anchor="start" font-weight="600">91.5%</text>
+<text class="hott" x="828" y="62.6" font-size="13.6" text-anchor="end" font-weight="580">71.8 meV</text>
+<path class="rule2" fill="none" stroke-width="1" d="M2 74.5 L830 74.5"/>
+<text class="fg" x="2" y="96" font-size="14.2" text-anchor="start" font-weight="480">Pairwise Extra Trees</text>
+<path d="M489.63 91 L620.14 91" class="stem" stroke-width="2.6"/>
+<circle class="mark" cx="489.63" cy="91" r="5.3"/>
+<circle class="dot" cx="620.14" cy="91" r="4.8"/>
+<text class="fg" x="479.63" y="95.6" font-size="13.6" text-anchor="end" font-weight="540">68.8%</text>
+<text class="muted" x="630.14" y="95.6" font-size="13.6" text-anchor="start" font-weight="480">90.6%</text>
+<text class="muted" x="828" y="95.6" font-size="13.6" text-anchor="end" font-weight="460">67.9 meV</text>
+<path class="rule2" fill="none" stroke-width="1" d="M2 107.5 L830 107.5"/>
+<text class="fg" x="2" y="129" font-size="14.2" text-anchor="start" font-weight="480">Pairwise ridge</text>
+<path d="M439.55 124 L601.84 124" class="stem" stroke-width="2.6"/>
+<circle class="mark" cx="439.55" cy="124" r="5.3"/>
+<circle class="dot" cx="601.84" cy="124" r="4.8"/>
+<text class="fg" x="429.55" y="128.6" font-size="13.6" text-anchor="end" font-weight="540">60.4%</text>
+<text class="muted" x="611.84" y="128.6" font-size="13.6" text-anchor="start" font-weight="480">87.6%</text>
+<text class="muted" x="828" y="128.6" font-size="13.6" text-anchor="end" font-weight="460">96.8 meV</text>
+<path class="rule2" fill="none" stroke-width="1" d="M2 140.5 L830 140.5"/>
+<text class="fg" x="2" y="162" font-size="14.2" text-anchor="start" font-weight="480">Local potential proxy</text>
+<path d="M381.76 157 L569.57 157" class="stem" stroke-width="2.6"/>
+<circle class="mark" cx="381.76" cy="157" r="5.3"/>
+<circle class="dot" cx="569.57" cy="157" r="4.8"/>
+<text class="fg" x="371.76" y="161.6" font-size="13.6" text-anchor="end" font-weight="540">50.7%</text>
+<text class="muted" x="579.57" y="161.6" font-size="13.6" text-anchor="start" font-weight="480">82.2%</text>
+<text class="muted" x="828" y="161.6" font-size="13.6" text-anchor="end" font-weight="460">143.7 meV</text>
+<path class="rule2" fill="none" stroke-width="1" d="M2 173.5 L830 173.5"/>
+<text class="fg" x="2" y="195" font-size="14.2" text-anchor="start" font-weight="480">Smooth coordination</text>
+<path d="M356.72 190 L582.58 190" class="stem" stroke-width="2.6"/>
+<circle class="mark" cx="356.72" cy="190" r="5.3"/>
+<circle class="dot" cx="582.58" cy="190" r="4.8"/>
+<text class="fg" x="346.72" y="194.6" font-size="13.6" text-anchor="end" font-weight="540">46.5%</text>
+<text class="muted" x="592.58" y="194.6" font-size="13.6" text-anchor="start" font-weight="480">84.4%</text>
+<text class="muted" x="828" y="194.6" font-size="13.6" text-anchor="end" font-weight="460">202.7 meV</text>
+<path class="rule2" fill="none" stroke-width="1" d="M2 206.5 L830 206.5"/>
+<text class="fg" x="2" y="228" font-size="14.2" text-anchor="start" font-weight="480">Random expectation</text>
+<path d="M312.98 223 L547.1 223" class="stem" stroke-width="2.6"/>
+<circle class="mark" cx="312.98" cy="223" r="5.3"/>
+<circle class="dot" cx="547.1" cy="223" r="4.8"/>
+<text class="fg" x="302.98" y="227.6" font-size="13.6" text-anchor="end" font-weight="540">39.2%</text>
+<text class="muted" x="557.1" y="227.6" font-size="13.6" text-anchor="start" font-weight="480">78.4%</text>
+<text class="muted" x="828" y="227.6" font-size="13.6" text-anchor="end" font-weight="460">234.8 meV</text>
+<path class="rule" fill="none" stroke-width="1" d="M2 245 L830 245"/>
+</svg>

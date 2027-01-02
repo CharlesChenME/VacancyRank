@@ -1,6 +1,6 @@
-<p><a href="https://charleschenme.github.io/VacancyRank/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CharlesChenME/VacancyRank/main/assets/readme/en-night-small.webp?v=c6acaec94a"><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/CharlesChenME/VacancyRank/main/assets/readme/en-day-small.webp?v=e89a44ef39"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CharlesChenME/VacancyRank/main/assets/readme/en-night.webp?v=7ab4b15708"><img width="100%" src="https://raw.githubusercontent.com/CharlesChenME/VacancyRank/main/assets/readme/en-day.webp?v=2988095ee2" alt="VacancyRank. Which oxygen site goes first? Orange marks two oxygen sites in ZrO₂. O1, left empty, has three zirconium neighbours. O2 has four. Open the interactive demo."></picture></a></p>
+<p><a href="https://byhaochen.github.io/VacancyRank/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byhaochen/VacancyRank/main/assets/readme/en-night-small.webp?v=e48d006521"><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/byhaochen/VacancyRank/main/assets/readme/en-day-small.webp?v=f79077cd0e"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byhaochen/VacancyRank/main/assets/readme/en-night.webp?v=eb6917e7d0"><img width="100%" src="https://raw.githubusercontent.com/byhaochen/VacancyRank/main/assets/readme/en-day.webp?v=d0a597dce9" alt="VacancyRank. Which oxygen site goes first? Orange marks two oxygen sites in ZrO₂. O1, left empty, has three zirconium neighbours. O2 has four. Open the interactive demo."></picture></a></p>
 
-**[Try the demo](https://charleschenme.github.io/VacancyRank/)** · [中文](README.zh-CN.md) · [Methods](METHODS.md) · [Predictions](benchmarks/predictions.csv)
+**[Try the demo](https://byhaochen.github.io/VacancyRank/)** · [中文](README.zh-CN.md) · [Methods](METHODS.md) · [Predictions](benchmarks/predictions.csv)
 
 Give VacancyRank an oxide crystal and a vacancy charge. It ranks the distinct oxygen sites with a model trained in PyTorch and can export candidate structures for density functional theory (DFT) calculations.
 
@@ -10,14 +10,14 @@ The first two picks included the lowest-energy site in **565 of 670 tests (84.3%
 
 In [ZrO₂](examples/ZrO2.cif), O1 has three zirconium neighbours and O2 has four. The banner shows a vacancy at O1 (left) and an oxygen atom at O2 (right), both in orange. A neutral vacancy costs less to form at **O2**. At +1 and +2, **O1** is favoured.
 
-<p><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/CharlesChenME/VacancyRank/main/assets/readme/charge-en-small.svg?v=753f0685f7"><img width="100%" src="https://raw.githubusercontent.com/CharlesChenME/VacancyRank/main/assets/readme/charge-en.svg?v=23ef1a0cd3" alt="Energy of O1 relative to O2 in ZrO₂. At charges 0, +1 and +2, DFT gives +0.088, −0.410 and −0.774 eV. VacancyRank predicts +0.128, −0.248 and −0.541 eV."></picture></p>
+<p><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byhaochen/VacancyRank/main/assets/readme/charge-en-night-small.svg?v=887e177dc5"><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/byhaochen/VacancyRank/main/assets/readme/charge-en-day-small.svg?v=f65f2c81c6"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byhaochen/VacancyRank/main/assets/readme/charge-en-night.svg?v=bfcad4516c"><img width="100%" src="https://raw.githubusercontent.com/byhaochen/VacancyRank/main/assets/readme/charge-en-day.svg?v=a50c96beb0" alt="Energy of O1 relative to O2 in ZrO₂. At charges 0, +1 and +2, DFT gives +0.088, −0.410 and −0.774 eV. VacancyRank predicts +0.128, −0.248 and −0.541 eV."></picture></p>
 
-Select **Charge reversal** in the [explorer](https://charleschenme.github.io/VacancyRank/) and switch from 0 to +2. The model picks the right site at all three charges. At +2, it underestimates the energy difference, predicting 0.541 eV against 0.774 eV from DFT.
+Select **Charge reversal** in the [explorer](https://byhaochen.github.io/VacancyRank/) and switch from 0 to +2. The model picks the right site at all three charges. At +2, it underestimates the energy difference, predicting 0.541 eV against 0.774 eV from DFT.
+
+[![The explorer compares four oxygen sites in TiO₂ with the DFT results.](docs/assets/explorer.png)](https://byhaochen.github.io/VacancyRank/)
 
 <details>
 <summary>Three more cases to try in the demo</summary>
-
-[![The explorer compares four oxygen sites in TiO₂ with the DFT results.](docs/assets/explorer.png)](https://charleschenme.github.io/VacancyRank/)
 
 - **TiO₂, +2** · Hide the DFT results, rotate the structure and pick one of four sites. Reveal the energies to check your choice.
 - **Tl₂Pt₂O₇, neutral** · All five networks choose O1. O2 is lower by 1.286 eV. Unanimity can be misleading.
@@ -67,6 +67,8 @@ The benchmark covers **1,240 decisions across 601 oxides**. All structures, site
 
 A hit means the chosen site or pair includes the corrected DFT minimum. Mean miss is the average energy penalty for trying only the first site.
 
+<p><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byhaochen/VacancyRank/main/assets/readme/benchmark-en-night-small.svg?v=4436fada50"><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/byhaochen/VacancyRank/main/assets/readme/benchmark-en-day-small.svg?v=4899afa95d"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byhaochen/VacancyRank/main/assets/readme/benchmark-en-night.svg?v=5c64d7f349"><img width="100%" src="https://raw.githubusercontent.com/byhaochen/VacancyRank/main/assets/readme/benchmark-en-day.svg?v=2769f7772c" alt="Hit rates and mean miss across 1,240 held-out oxygen-vacancy ranking decisions comparing VacancyRank, Pairwise Extra Trees, Pairwise ridge, local potential proxy, smooth coordination and random selection."></picture></p>
+
 | Method | Top 1 | Top 2 | Mean miss |
 |:--|--:|--:|--:|
 | Random, exact expectation | 39.2% | 78.4% | 234.8 meV |
@@ -95,7 +97,7 @@ python -m tools.replay --weights runs/new/weights.json --out runs/new --demo run
 python -m tools.trees --out runs/trees
 ```
 
-[Test runs](https://github.com/CharlesChenME/VacancyRank/actions/workflows/test.yml) · [Data audit](DATA.md) · [Rebuild the dataset](DATA.md#rebuild-from-source) · [Model and limitations](METHODS.md)
+[Test runs](https://github.com/byhaochen/VacancyRank/actions/workflows/test.yml) · [Data audit](DATA.md) · [Rebuild the dataset](DATA.md#rebuild-from-source) · [Model and limitations](METHODS.md)
 
 ## Scope and credit
 

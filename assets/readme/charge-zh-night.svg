@@ -2,8 +2,7 @@
 <title id="title">ZrO₂ 中两种氧位点的能量差</title><desc id="caption">ΔE = E(O1) − E(O2), eV. 0  DFT +0.088   VacancyRank +0.128  ·  +1  DFT −0.410   VacancyRank −0.248  ·  +2  DFT −0.774   VacancyRank −0.541</desc>
 <style>
 text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,"PingFang SC","Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
-.fg{fill:#1f2935}.muted{fill:#586572}.ref{fill:#35629f}.dim{fill:#8292a5}.rule{stroke:#dbe2e8}.axis{stroke:#9aa8b6}.zero{stroke:#8595a3}.stem{stroke:#9db7d7}.mark{fill:#3f6ca8}.hot{fill:#e8501c}.hott{fill:#c2410c}.dot{fill:#fff;stroke:#718399;stroke-width:1.75}.level{stroke:#a8b7c8}
-@media(prefers-color-scheme:dark){.fg{fill:#edf3f9}.muted{fill:#abb9c8}.ref{fill:#86ace0}.dim{fill:#829bb9}.rule{stroke:#293644}.axis{stroke:#728194}.zero{stroke:#76879b}.stem{stroke:#557fae}.mark{fill:#86ace0}.hot{fill:#ff6e36}.hott{fill:#ff8a52}.dot{fill:#0d1117;stroke:#b8c5d5}.level{stroke:#7387a0}}
+.fg{fill:#edf3f9}.muted{fill:#abb9c8}.ref{fill:#86ace0}.dim{fill:#829bb9}.rule{stroke:#293644}.rule2{stroke:#1f2a36}.axis{stroke:#728194}.zero{stroke:#76879b}.stem{stroke:#557fae}.stemhot{stroke:#a35235}.mark{fill:#86ace0}.hot{fill:#ff6e36}.hott{fill:#ff8a52}.dot{fill:#0d1117;stroke:#b8c5d5;stroke-width:1.75}.dothot{fill:#0d1117;stroke:#ff6e36;stroke-width:1.9}.level{stroke:#7387a0}.hirow{fill:#1e1614}
 </style>
 <text class="fg" x="2" y="17" font-size="15" text-anchor="start" font-weight="570">ΔE = E(O1) − E(O2)  (eV)</text>
 <rect class="ref" x="599" y="9" width="16" height="7" rx="1.8"/>

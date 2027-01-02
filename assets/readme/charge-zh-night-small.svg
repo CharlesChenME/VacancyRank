@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="356" height="236" viewBox="0 0 356 236" role="img" aria-labelledby="title caption" lang="zh-CN">
+<title id="title">ZrO₂ 中两种氧位点的能量差</title><desc id="caption">ΔE = E(O1) − E(O2), eV. 0  DFT +0.088   VacancyRank +0.128  ·  +1  DFT −0.410   VacancyRank −0.248  ·  +2  DFT −0.774   VacancyRank −0.541</desc>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,"PingFang SC","Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+.fg{fill:#edf3f9}.muted{fill:#abb9c8}.ref{fill:#86ace0}.dim{fill:#829bb9}.rule{stroke:#293644}.rule2{stroke:#1f2a36}.axis{stroke:#728194}.zero{stroke:#76879b}.stem{stroke:#557fae}.stemhot{stroke:#a35235}.mark{fill:#86ace0}.hot{fill:#ff6e36}.hott{fill:#ff8a52}.dot{fill:#0d1117;stroke:#b8c5d5;stroke-width:1.75}.dothot{fill:#0d1117;stroke:#ff6e36;stroke-width:1.9}.level{stroke:#7387a0}.hirow{fill:#1e1614}
+</style>
+<text class="fg" x="1" y="17" font-size="12.4" text-anchor="start" font-weight="570">ΔE = E(O1) − E(O2)  (eV)</text>
+<rect class="ref" x="184" y="9" width="11" height="7" rx="1.8"/>
+<text class="muted" x="200" y="17" font-size="12" text-anchor="start" font-weight="540">DFT</text>
+<rect class="dim" x="240" y="9" width="11" height="7" rx="1.8"/>
+<text class="muted" x="256" y="17" font-size="12" text-anchor="start" font-weight="540">VacancyRank</text>
+<path class="rule" fill="none" stroke-width="1" d="M1 31.5 L355 31.5"/>
+<text class="fg" x="1" y="65" font-size="12" text-anchor="start" font-weight="560">q = 0</text>
+<rect class="ref" x="233" y="47" width="15.82" height="7" rx="1.6"/>
+<text class="fg" x="255.82" y="54.9" font-size="12" text-anchor="start" font-weight="560">+0.088</text>
+<rect class="dim" x="233" y="64" width="22.83" height="7" rx="1.6"/>
+<text class="muted" x="262.83" y="71.9" font-size="12" text-anchor="start" font-weight="450">+0.128</text>
+<path class="rule" fill="none" stroke-width="1" d="M1 86.5 L355 86.5"/>
+<text class="fg" x="1" y="120" font-size="12" text-anchor="start" font-weight="560">q = +1</text>
+<rect class="ref" x="159.66" y="102" width="73.34" height="7" rx="1.6"/>
+<text class="fg" x="152.66" y="109.9" font-size="12" text-anchor="end" font-weight="560">−0.410</text>
+<rect class="dim" x="188.63" y="119" width="44.37" height="7" rx="1.6"/>
+<text class="muted" x="181.63" y="126.9" font-size="12" text-anchor="end" font-weight="450">−0.248</text>
+<path class="rule" fill="none" stroke-width="1" d="M1 141.5 L355 141.5"/>
+<text class="fg" x="1" y="175" font-size="12" text-anchor="start" font-weight="560">q = +2</text>
+<rect class="ref" x="94.38" y="157" width="138.62" height="7" rx="1.6"/>
+<text class="fg" x="87.38" y="164.9" font-size="12" text-anchor="end" font-weight="560">−0.774</text>
+<rect class="dim" x="136.16" y="174" width="96.84" height="7" rx="1.6"/>
+<text class="muted" x="129.16" y="181.9" font-size="12" text-anchor="end" font-weight="450">−0.541</text>
+<path class="zero" fill="none" stroke-width="1" d="M233 32 L233 195"/>
+<path class="rule" fill="none" stroke-width="1" d="M1 195.5 L355 195.5"/>
+<text class="ref" x="224" y="219" font-size="12" text-anchor="end" font-weight="550">← O1 能量更低</text>
+<text class="ref" x="242" y="219" font-size="12" text-anchor="start" font-weight="550">O2 能量更低 →</text>
+</svg>

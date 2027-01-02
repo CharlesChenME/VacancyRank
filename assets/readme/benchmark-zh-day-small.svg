@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="356" height="286" viewBox="0 0 356 286" role="img" aria-labelledby="title caption" lang="zh-CN">
+<title id="title">1,240 组折外排序任务的命中率对比</title><desc id="caption">1,240 held-out oxygen-vacancy ranking decisions (601 oxides). VacancyRank: Top-1 66.6%, Top-2 91.5%, mean miss 71.8 meV · Pairwise Extra Trees: Top-1 68.8%, Top-2 90.6%, mean miss 67.9 meV · Pairwise ridge: Top-1 60.4%, Top-2 87.6%, mean miss 96.8 meV · Local potential proxy: Top-1 50.7%, Top-2 82.2%, mean miss 143.7 meV · Smooth coordination: Top-1 46.5%, Top-2 84.4%, mean miss 202.7 meV · Random expectation: Top-1 39.2%, Top-2 78.4%, mean miss 234.8 meV</desc>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,"PingFang SC","Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+.fg{fill:#1f2935}.muted{fill:#586572}.ref{fill:#35629f}.dim{fill:#8292a5}.rule{stroke:#dbe2e8}.rule2{stroke:#e7ecf1}.axis{stroke:#9aa8b6}.zero{stroke:#8595a3}.stem{stroke:#9db7d7}.stemhot{stroke:#f2a68a}.mark{fill:#3f6ca8}.hot{fill:#e8501c}.hott{fill:#c2410c}.dot{fill:#fff;stroke:#718399;stroke-width:1.75}.dothot{fill:#fff;stroke:#e8501c;stroke-width:1.9}.level{stroke:#a8b7c8}.hirow{fill:#fef6f3}
+</style>
+<text class="fg" x="2" y="16" font-size="12" text-anchor="start" font-weight="570">折外命中率</text>
+<circle class="mark" cx="154" cy="12" r="3.8"/>
+<text class="fg" x="163" y="16" font-size="11.2" text-anchor="start" font-weight="560">首选</text>
+<circle class="dot" cx="236" cy="12" r="3.8"/>
+<text class="muted" x="245" y="16" font-size="11.2" text-anchor="start" font-weight="520">前两位</text>
+<path class="rule" fill="none" stroke-width="1" d="M2 32 L354 32"/>
+<path class="rule2" fill="none" stroke-width="1" d="M177.43 33 L177.43 246"/>
+<text class="muted" x="177.43" y="264" font-size="10.6" text-anchor="middle" font-weight="460">40%</text>
+<path class="rule2" fill="none" stroke-width="1" d="M220.29 33 L220.29 246"/>
+<text class="muted" x="220.29" y="264" font-size="10.6" text-anchor="middle" font-weight="460">60%</text>
+<path class="rule2" fill="none" stroke-width="1" d="M263.14 33 L263.14 246"/>
+<text class="muted" x="263.14" y="264" font-size="10.6" text-anchor="middle" font-weight="460">80%</text>
+<path class="rule2" fill="none" stroke-width="1" d="M306 33 L306 246"/>
+<text class="muted" x="306" y="264" font-size="10.6" text-anchor="middle" font-weight="460">100%</text>
+<rect class="hirow" x="0" y="41" width="356" height="30" rx="4"/>
+<text class="hott" x="6" y="60" font-size="11.2" text-anchor="start" font-weight="620">VacancyRank</text>
+<path d="M234.46 56 L287.85 56" class="stemhot" stroke-width="2"/>
+<circle class="hot" cx="234.46" cy="56" r="4.3"/>
+<circle class="dothot" cx="287.85" cy="56" r="3.8"/>
+<text class="hott" x="227.46" y="59.8" font-size="10.4" text-anchor="end" font-weight="640">66.6%</text>
+<text class="hott" x="294.85" y="59.8" font-size="10.4" text-anchor="start" font-weight="600">91.5%</text>
+<path class="rule2" fill="none" stroke-width="1" d="M2 73 L354 73"/>
+<text class="fg" x="2" y="94" font-size="11.2" text-anchor="start" font-weight="480">成对极端随机树</text>
+<path d="M239.12 90 L285.95 90" class="stem" stroke-width="2"/>
+<circle class="mark" cx="239.12" cy="90" r="4.3"/>
+<circle class="dot" cx="285.95" cy="90" r="3.8"/>
+<text class="fg" x="232.12" y="93.8" font-size="10.4" text-anchor="end" font-weight="540">68.8%</text>
+<text class="muted" x="292.95" y="93.8" font-size="10.4" text-anchor="start" font-weight="480">90.6%</text>
+<path class="rule2" fill="none" stroke-width="1" d="M2 107 L354 107"/>
+<text class="fg" x="2" y="128" font-size="11.2" text-anchor="start" font-weight="480">成对岭回归</text>
+<path d="M221.15 124 L279.39 124" class="stem" stroke-width="2"/>
+<circle class="mark" cx="221.15" cy="124" r="4.3"/>
+<circle class="dot" cx="279.39" cy="124" r="3.8"/>
+<text class="fg" x="214.15" y="127.8" font-size="10.4" text-anchor="end" font-weight="540">60.4%</text>
+<text class="muted" x="286.39" y="127.8" font-size="10.4" text-anchor="start" font-weight="480">87.6%</text>
+<path class="rule2" fill="none" stroke-width="1" d="M2 141 L354 141"/>
+<text class="fg" x="2" y="162" font-size="11.2" text-anchor="start" font-weight="480">最低局域势近似值</text>
+<path d="M200.41 158 L267.81 158" class="stem" stroke-width="2"/>
+<circle class="mark" cx="200.41" cy="158" r="4.3"/>
+<circle class="dot" cx="267.81" cy="158" r="3.8"/>
+<text class="fg" x="193.41" y="161.8" font-size="10.4" text-anchor="end" font-weight="540">50.7%</text>
+<text class="muted" x="274.81" y="161.8" font-size="10.4" text-anchor="start" font-weight="480">82.2%</text>
+<path class="rule2" fill="none" stroke-width="1" d="M2 175 L354 175"/>
+<text class="fg" x="2" y="196" font-size="11.2" text-anchor="start" font-weight="480">最低平滑配位数</text>
+<path d="M191.43 192 L272.47 192" class="stem" stroke-width="2"/>
+<circle class="mark" cx="191.43" cy="192" r="4.3"/>
+<circle class="dot" cx="272.47" cy="192" r="3.8"/>
+<text class="fg" x="184.43" y="195.8" font-size="10.4" text-anchor="end" font-weight="540">46.5%</text>
+<text class="muted" x="279.47" y="195.8" font-size="10.4" text-anchor="start" font-weight="480">84.4%</text>
+<path class="rule2" fill="none" stroke-width="1" d="M2 209 L354 209"/>
+<text class="fg" x="2" y="230" font-size="11.2" text-anchor="start" font-weight="480">随机抽取期望</text>
+<path d="M175.73 226 L259.74 226" class="stem" stroke-width="2"/>
+<circle class="mark" cx="175.73" cy="226" r="4.3"/>
+<circle class="dot" cx="259.74" cy="226" r="3.8"/>
+<text class="fg" x="168.73" y="229.8" font-size="10.4" text-anchor="end" font-weight="540">39.2%</text>
+<text class="muted" x="266.74" y="229.8" font-size="10.4" text-anchor="start" font-weight="480">78.4%</text>
+<path class="rule" fill="none" stroke-width="1" d="M2 246 L354 246"/>
+</svg>

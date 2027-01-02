@@ -1,6 +1,6 @@
-<p><a href="https://charleschenme.github.io/VacancyRank/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CharlesChenME/VacancyRank/main/assets/readme/zh-night-small.webp?v=69b9d4e0c4"><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/CharlesChenME/VacancyRank/main/assets/readme/zh-day-small.webp?v=2347fb848a"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CharlesChenME/VacancyRank/main/assets/readme/zh-night.webp?v=912a373f1a"><img width="100%" src="https://raw.githubusercontent.com/CharlesChenME/VacancyRank/main/assets/readme/zh-day.webp?v=a133a2700a" alt="VacancyRank · 氧空位排序。橙色标出 ZrO₂ 中的两种氧位点，空着的 O1 与三个锆原子相邻，实心的 O2 与四个锆原子相邻。打开交互演示。"></picture></a></p>
+<p><a href="https://byhaochen.github.io/VacancyRank/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byhaochen/VacancyRank/main/assets/readme/zh-night-small.webp?v=a0eea25630"><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/byhaochen/VacancyRank/main/assets/readme/zh-day-small.webp?v=3b4f531238"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byhaochen/VacancyRank/main/assets/readme/zh-night.webp?v=cdad22768e"><img width="100%" src="https://raw.githubusercontent.com/byhaochen/VacancyRank/main/assets/readme/zh-day.webp?v=a92f83d7f9" alt="VacancyRank · 氧空位排序。橙色标出 ZrO₂ 中的两种氧位点，空着的 O1 与三个锆原子相邻，实心的 O2 与四个锆原子相邻。打开交互演示。"></picture></a></p>
 
-**[打开演示](https://charleschenme.github.io/VacancyRank/)** · [English](README.md) · [方法](METHODS.md) · [逐位点预测](benchmarks/predictions.csv)
+**[打开演示](https://byhaochen.github.io/VacancyRank/)** · [English](README.md) · [方法](METHODS.md) · [逐位点预测](benchmarks/predictions.csv)
 
 给定氧化物晶体结构和空位电荷态，VacancyRank 用小型 PyTorch 模型给不等价氧位点排序。输入 CIF 或 POSCAR，即可在本机 CPU 上生成供密度泛函理论（DFT）计算使用的候选结构。
 
@@ -10,14 +10,14 @@
 
 在 [ZrO₂](examples/ZrO2.cif) 中，O1 有三个近邻锆原子，O2 有四个。主图左侧的橙色标记表示 O1 处的空位，右侧的橙色实心球表示 O2 处的氧原子。在 **O2** 形成中性空位所需的能量更低。电荷变为 +1 或 +2 时，**O1** 的能量更低。
 
-<p><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/CharlesChenME/VacancyRank/main/assets/readme/charge-zh-small.svg?v=d9b2de8f3c"><img width="100%" src="https://raw.githubusercontent.com/CharlesChenME/VacancyRank/main/assets/readme/charge-zh.svg?v=a9d74a14b3" alt="ZrO₂ 中 O1 相对 O2 的能量差。电荷为 0、+1、+2 时，DFT 分别得到 +0.088、−0.410、−0.774 eV，模型分别给出 +0.128、−0.248、−0.541 eV。"></picture></p>
+<p><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byhaochen/VacancyRank/main/assets/readme/charge-zh-night-small.svg?v=bc9b41f4f4"><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/byhaochen/VacancyRank/main/assets/readme/charge-zh-day-small.svg?v=9be1ae9877"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byhaochen/VacancyRank/main/assets/readme/charge-zh-night.svg?v=67e83b7a68"><img width="100%" src="https://raw.githubusercontent.com/byhaochen/VacancyRank/main/assets/readme/charge-zh-day.svg?v=c835f2a323" alt="ZrO₂ 中 O1 相对 O2 的能量差。电荷为 0、+1、+2 时，DFT 分别得到 +0.088、−0.410、−0.774 eV，模型分别给出 +0.128、−0.248、−0.541 eV。"></picture></p>
 
-在[交互演示](https://charleschenme.github.io/VacancyRank/)里选择 **Charge reversal**，把电荷从 0 切换到 +2。模型在三个电荷态下都排对了次序，但在 +2 时低估了两位点的能量差，预测为 0.541 eV，DFT 参考值为 0.774 eV。
+在[交互演示](https://byhaochen.github.io/VacancyRank/)里选择 **Charge reversal**，把电荷从 0 切换到 +2。模型在三个电荷态下都排对了次序，但在 +2 时低估了两位点的能量差，预测为 0.541 eV，DFT 参考值为 0.774 eV。
+
+[![在 TiO₂ 的四个不等价氧位点间切换，并对照 DFT 结果。](docs/assets/explorer.png)](https://byhaochen.github.io/VacancyRank/)
 
 <details>
 <summary>查看局域结构、一次模型误判和能量参考的影响</summary>
-
-[![在 TiO₂ 的四个不等价氧位点间切换，并对照 DFT 结果。](docs/assets/explorer.png)](https://charleschenme.github.io/VacancyRank/)
 
 - **TiO₂，+2**　先隐藏 DFT 结果，旋转局域结构，从四个位点里选一个，再揭晓结果。
 - **Tl₂Pt₂O₇，中性**　五个网络都选了 O1，实际 O2 低了 1.286 eV。全票通过也会判断失误。
@@ -67,6 +67,8 @@ O4        96      24          0.9118       0
 
 命中指候选中包含修正后的 DFT 最低能位点。平均能量损失指只选首位时，相比真正最低能位点平均高出的能量。
 
+<p><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byhaochen/VacancyRank/main/assets/readme/benchmark-zh-night-small.svg?v=4008e1cafc"><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/byhaochen/VacancyRank/main/assets/readme/benchmark-zh-day-small.svg?v=1f3e95842b"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byhaochen/VacancyRank/main/assets/readme/benchmark-zh-night.svg?v=fcd022023e"><img width="100%" src="https://raw.githubusercontent.com/byhaochen/VacancyRank/main/assets/readme/benchmark-zh-day.svg?v=c9547ecb1b" alt="1,240 组折外氧空位排序任务的命中率与平均能量损失对比：VacancyRank、成对极端随机树、成对岭回归、最低局域势近似值、最低平滑配位数和随机抽取期望。"></picture></p>
+
 | 方法 | 首选命中 | 前两位覆盖 | 平均能量损失 |
 |:--|--:|--:|--:|
 | 随机抽取的理论期望 | 39.2% | 78.4% | 234.8 meV |
@@ -95,7 +97,7 @@ python -m tools.replay --weights runs/new/weights.json --out runs/new --demo run
 python -m tools.trees --out runs/trees
 ```
 
-[自动测试](https://github.com/CharlesChenME/VacancyRank/actions/workflows/test.yml) · [数据审计](DATA.md) · [重建数据集](DATA.md#rebuild-from-source) · [模型与局限](METHODS.md)
+[自动测试](https://github.com/byhaochen/VacancyRank/actions/workflows/test.yml) · [数据审计](DATA.md) · [重建数据集](DATA.md#rebuild-from-source) · [模型与局限](METHODS.md)
 
 ## 适用范围与数据来源
 
